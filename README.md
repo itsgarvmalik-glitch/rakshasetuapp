@@ -114,7 +114,7 @@ See [`/docs/architecture.md`](docs/architecture.md) for the full system design, 
 
 ```bash
 # Clone the repository
-git clone https://github.com/<your-org>/crisisconnect.git
+git clone https://github.com/itsgarvmalik-glitch/rakshasetuapp.git
 cd crisisconnect
 
 # Backend setup
